@@ -6,7 +6,7 @@
     "billetterie_url": "https://www.katorza.fr/katorza/alaffiche/katorza"
   },
   "source": "https://www.cinefil.com/cinema/le-katorza-nantes/programmation",
-  "scraped_at": "2026-12-02T07:00:06+01:00",
+  "scraped_at": "2026-12-09T09:00:06+01:00",
   "films": [
     {
       "title": "Club Kid",
@@ -17,9 +17,9 @@
         "Jordan Firstman"
       ],
       "cast": [
-        "Jamil Zraikat",
         "Jordan Firstman",
-        "Diego Calva"
+        "Reggie Absolom",
+        "Cara Delevingne"
       ],
       "synopsis": "La vie d'un ancien organisateur de fêtes clandestines usé par le temps prend une tournure inattendue quand il est forcé de s'occuper d'un fils dont il ignorait l'existence.",
       "poster_url": "posters/1453942.webp",
@@ -27,123 +27,38 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "15:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "14:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-03",
+          "date": "2026-12-09",
           "time": "18:00",
           "version": "VO"
         },
         {
-          "date": "2026-12-04",
-          "time": "15:55",
+          "date": "2026-12-10",
+          "time": "13:55",
           "version": "VO"
         },
         {
-          "date": "2026-12-04",
-          "time": "22:20",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "18:15",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "22:15",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "15:50",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "20:35",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "14:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "18:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "16:35",
-          "version": "VO"
-        }
-      ]
-    },
-    {
-      "title": "Congo Boy",
-      "year": 2026,
-      "duration_min": 90,
-      "genre": "Drame",
-      "directors": [
-        "Rafiki Fariala"
-      ],
-      "cast": [
-        "Bradley Fiomona Dembeasset",
-        "Christy Djomanda Louba",
-        "Pétruche Mbomba"
-      ],
-      "synopsis": "Bangui, République Centrafricaine. Robert a 17 ans et se verrait bien faire carrière dans la musique, malgré l’opposition de son père qui veut absolument le voir faire de grandes études. Mais Robert n’est pas un centrafricain comme les autres, c’est un réfugié congolais. Quand la République Centrafricaine, fin 2013, plonge dans la crise et les affrontements entre milices, les parents de Robert décident de quitter le pays. Ils se procurent alors de faux passeports, mais se font attraper à la frontière et les deux parents sont condamnés à la prison. Robert se retrouve seul avec la charge de ses quatre frères et soeurs cadets âgés de 3 à 11 ans. Pour les nourrir, il doit travailler sans cesse et n’a pas le temps de préparer son bac. Contre toute attente, la musique pourrait l’aider à sauver sa famille, car les concerts paient bien. Un grand concours se prépare au stade avec un gros chèque à la clef pour le vainqueur… Pour y parvenir Robert va devoir se battre sur tous les fronts.",
-      "poster_url": "posters/1529544.webp",
-      "detail_url": "https://www.cinefil.com/film/congo-boy",
-      "trailer_youtube_id": null,
-      "seances": [
-        {
-          "date": "2026-12-02",
-          "time": "18:15",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "16:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-04",
+          "date": "2026-12-11",
           "time": "18:35",
           "version": "VO"
         },
         {
-          "date": "2026-12-06",
-          "time": "11:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "13:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "16:10",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
+          "date": "2026-12-12",
           "time": "18:15",
           "version": "VO"
         },
         {
-          "date": "2026-12-08",
-          "time": "13:55",
+          "date": "2026-12-14",
+          "time": "14:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "18:10",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:20",
           "version": "VO"
         }
       ]
@@ -167,89 +82,189 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "16:00",
+          "date": "2026-12-09",
+          "time": "18:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "time": "20:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
-          "time": "14:05",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "20:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "14:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "20:30",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "22:20",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "16:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "20:05",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "22:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
+          "date": "2026-12-10",
           "time": "14:00",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
-          "time": "21:00",
+          "date": "2026-12-10",
+          "time": "18:20",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "10:30",
+          "date": "2026-12-11",
+          "time": "18:25",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "14:05",
+          "date": "2026-12-11",
+          "time": "20:55",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "20:35",
+          "date": "2026-12-12",
+          "time": "17:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
-          "time": "16:10",
+          "date": "2026-12-12",
+          "time": "22:20",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-13",
+          "time": "18:35",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-13",
           "time": "20:45",
           "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "14:00",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "18:15",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:20",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "20:45",
+          "version": "VF"
+        }
+      ]
+    },
+    {
+      "title": "Dune : Troisième partie",
+      "year": 2026,
+      "duration_min": 151,
+      "genre": "Aventure",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa"
+      ],
+      "synopsis": "La conclusion épique. Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?",
+      "poster_url": "posters/1581925.webp",
+      "detail_url": "https://www.cinefil.com/film/dune-troisieme-partie",
+      "trailer_youtube_id": null,
+      "seances": [
+        {
+          "date": "2026-12-15",
+          "time": "20:15",
+          "version": "VO"
+        }
+      ]
+    },
+    {
+      "title": "Everybody Digs Bill Evans",
+      "year": 2026,
+      "duration_min": 102,
+      "genre": "Drame",
+      "directors": [
+        "Grant Gee"
+      ],
+      "cast": [
+        "Anders Danielsen Lie",
+        "Bill Pullman",
+        "Laurie Metcalf"
+      ],
+      "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et constitué le trio parfait, avec le bassiste Scott LaFaro, considéré comme son âme sœur musicale. Une résidence au Village Vanguard de New York aboutit à l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Anéanti par le chagrin, Evans cesse de jouer.",
+      "poster_url": "posters/1547252.webp",
+      "detail_url": "https://www.cinefil.com/film/everybody-digs-bill-evans",
+      "trailer_youtube_id": null,
+      "seances": [
+        {
+          "date": "2026-12-09",
+          "time": "14:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "18:25",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "16:15",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "13:50",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "18:25",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "16:15",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "18:25",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "14:05",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:20",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "16:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "20:40",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "14:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:40",
+          "version": "VO"
         }
       ]
     },
@@ -272,73 +287,73 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "16:20",
+          "date": "2026-12-09",
+          "time": "15:55",
           "version": "VO"
         },
         {
-          "date": "2026-12-02",
-          "time": "20:25",
+          "date": "2026-12-09",
+          "time": "20:20",
           "version": "VO"
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-10",
           "time": "14:05",
           "version": "VO"
         },
         {
-          "date": "2026-12-03",
-          "time": "20:25",
+          "date": "2026-12-10",
+          "time": "18:35",
           "version": "VO"
         },
         {
-          "date": "2026-12-04",
-          "time": "16:20",
+          "date": "2026-12-11",
+          "time": "15:55",
           "version": "VO"
         },
         {
-          "date": "2026-12-04",
-          "time": "20:35",
+          "date": "2026-12-11",
+          "time": "20:15",
           "version": "VO"
         },
         {
-          "date": "2026-12-05",
-          "time": "14:10",
+          "date": "2026-12-12",
+          "time": "14:05",
           "version": "VO"
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-12",
           "time": "20:30",
           "version": "VO"
         },
         {
-          "date": "2026-12-06",
-          "time": "16:05",
+          "date": "2026-12-13",
+          "time": "16:25",
           "version": "VO"
         },
         {
-          "date": "2026-12-06",
-          "time": "20:45",
+          "date": "2026-12-13",
+          "time": "20:30",
           "version": "VO"
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "time": "14:05",
           "version": "VO"
         },
         {
-          "date": "2026-12-07",
-          "time": "20:45",
+          "date": "2026-12-14",
+          "time": "18:35",
           "version": "VO"
         },
         {
-          "date": "2026-12-08",
-          "time": "16:20",
+          "date": "2026-12-15",
+          "time": "16:15",
           "version": "VO"
         },
         {
-          "date": "2026-12-08",
-          "time": "20:25",
+          "date": "2026-12-15",
+          "time": "20:40",
           "version": "VO"
         }
       ]
@@ -362,144 +377,53 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "16:35",
+          "date": "2026-12-10",
+          "time": "18:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-11",
           "time": "13:55",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "16:35",
+          "date": "2026-12-13",
+          "time": "11:05",
           "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "18:30",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "11:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "15:55",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "14:05",
-          "version": "VF"
-        }
-      ]
-    },
-    {
-      "title": "Il faut brûler maman",
-      "year": 2026,
-      "duration_min": 95,
-      "genre": "Comédie",
-      "directors": [
-        "Albert Dupontel"
-      ],
-      "cast": [
-        "Louise Coldefy",
-        "Julia Piaton",
-        "Artus"
-      ],
-      "synopsis": "La mort leur va si bien Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
-      "poster_url": "posters/1485214.webp",
-      "detail_url": "https://www.cinefil.com/film/il-faut-bruler-maman",
-      "trailer_youtube_id": null,
-      "seances": [
-        {
-          "date": "2026-12-02",
-          "time": "18:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "14:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
+          "date": "2026-12-14",
           "time": "18:35",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "18:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "22:25",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "14:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "11:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "16:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "14:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "16:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "19:00",
+          "date": "2026-12-15",
+          "time": "13:55",
           "version": "VF"
         }
       ]
     },
     {
-      "title": "La bola negra",
+      "title": "Irish Travellers",
       "year": 2026,
-      "duration_min": 157,
-      "genre": "Drame",
+      "duration_min": 96,
+      "genre": "Documentaire",
       "directors": [
-        "Javier Ambrossi",
-        "Javier Calvo"
+        "Alexander Murphy"
       ],
       "cast": [
-        "Guitarricadelafuente",
-        "Miguel Bernardeau",
-        "Carlos González"
+        "Pa O’Reilly",
+        "Lisa O’Reilly",
+        "Sean O’Reilly"
       ],
-      "synopsis": "Le Bal noir, inspiré d'une pièce inachevée de Federico García Lorca, sera une revendication queer mettant en scène trois hommes à trois moments différents de l'histoire espagnole : 1932, 1937 et 2017.",
-      "poster_url": "posters/1506758.webp",
-      "detail_url": "https://www.cinefil.com/film/la-bola-negra",
+      "synopsis": "Le long d'une route oubliée, la famille O'Reilly vit dans une vieille caravane échouée au milieu des champs. Pa, Lisa et leurs dix enfants traversent les saisons dans ce fragile château de tôle, héritiers d'un mode de vie en sursis. Menacés d'expulsion, leur équilibre de fortune vacille mais ils résistent, fidèles à leurs traditions. Les enfants rient, les chiens aboient, la caravane tient encore, mais pour combien de temps ?",
+      "poster_url": "posters/1458284.webp",
+      "detail_url": "https://www.cinefil.com/film/irish-travellers",
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-06",
-          "time": "17:30",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "17:55",
+          "date": "2026-12-12",
+          "time": "16:00",
           "version": "VO"
         }
       ]
@@ -523,68 +447,58 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "13:55",
+          "date": "2026-12-09",
+          "time": "17:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-02",
-          "time": "20:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
+          "date": "2026-12-10",
           "time": "15:55",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
-          "time": "20:15",
+          "date": "2026-12-10",
+          "time": "20:30",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-11",
+          "time": "15:55",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "18:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "19:35",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "17:35",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "15:55",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "20:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
           "time": "13:55",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "20:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "15:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "20:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "13:55",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "20:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "16:35",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "20:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "13:55",
+          "date": "2026-12-15",
+          "time": "18:00",
           "version": "VF"
         }
       ]
@@ -608,18 +522,18 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-03",
-          "time": "18:05",
+          "date": "2026-12-12",
+          "time": "18:20",
           "version": "VO"
         },
         {
-          "date": "2026-12-05",
-          "time": "13:45",
+          "date": "2026-12-14",
+          "time": "16:20",
           "version": "VO"
         },
         {
-          "date": "2026-12-08",
-          "time": "17:55",
+          "date": "2026-12-15",
+          "time": "16:35",
           "version": "VO"
         }
       ]
@@ -639,165 +553,158 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "time": "14:15",
           "version": "VF"
         },
         {
-          "date": "2026-12-02",
-          "time": "16:15",
+          "date": "2026-12-12",
+          "time": "14:15",
           "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "16:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
+          "date": "2026-12-13",
           "time": "11:15",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-13",
           "time": "14:15",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
-          "time": "16:00",
+          "date": "2026-12-13",
+          "time": "16:05",
           "version": "VF"
         }
       ]
     },
     {
-      "title": "Les Braves (Coward)",
+      "title": "Mariage au goût d'orange",
       "year": 2026,
-      "duration_min": 120,
+      "duration_min": 115,
       "genre": "Drame",
       "directors": [
-        "Lukas Dhont"
+        "Christophe Honoré"
       ],
       "cast": [
-        "Emmanuel Macchia",
-        "Valentin Campagne",
-        "Jef Jacobs"
+        "Adele Exarchopoulos",
+        "Vincent Lacoste",
+        "Paul Kircher"
       ],
-      "synopsis": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes.",
-      "poster_url": "posters/1485217.webp",
-      "detail_url": "https://www.cinefil.com/film/les-braves-coward",
+      "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
+      "poster_url": "posters/1547258.webp",
+      "detail_url": "https://www.cinefil.com/film/mariage-au-gout-d-orange",
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "18:05",
+          "date": "2026-12-09",
+          "time": "13:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-09",
+          "time": "16:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "20:30",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "15:55",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-10",
           "time": "18:10",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "18:15",
+          "date": "2026-12-10",
+          "time": "20:30",
           "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "17:45",
+          "date": "2026-12-11",
+          "time": "13:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-11",
+          "time": "16:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "20:30",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "13:45",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "16:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "20:45",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-13",
           "time": "10:55",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
-          "time": "18:10",
+          "date": "2026-12-13",
+          "time": "13:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "18:10",
+          "date": "2026-12-13",
+          "time": "16:05",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
-          "time": "18:05",
-          "version": "VF"
-        }
-      ]
-    },
-    {
-      "title": "Marcel le Père Noël et le petit livreur de pizzas",
-      "year": 2024,
-      "duration_min": 45,
-      "genre": "Animation",
-      "directors": [
-        "Nicolas Bianco-Levrin",
-        "Julie Rembauville"
-      ],
-      "cast": [],
-      "synopsis": "Un soir de 24 décembre, quelque part dans une banlieue grise, le jeune Abdou, petit livreur de pizzas rêveur rencontre le véritable Père Noël, Marcel de son prénom. Le vieil homme est usé et fatigué et un bête accident de scooter compromet sa tournée.Grâce à Abdou qui met à contribution quelques personnages peu banals de son quartier, la distribution aura bien lieu. Dans un grand foutoir,Noël est sauvé en musique et en chansons!",
-      "poster_url": "posters/1176690.webp",
-      "detail_url": "https://www.cinefil.com/film/marcel-le-pere-noel-et-le-petit-livreur-de-pizzas",
-      "trailer_youtube_id": null,
-      "seances": [
-        {
-          "date": "2026-12-02",
-          "time": "14:30",
+          "date": "2026-12-13",
+          "time": "20:30",
           "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "14:30",
-          "version": "VF"
-        }
-      ]
-    },
-    {
-      "title": "Merci d'être venu",
-      "year": 2026,
-      "duration_min": 82,
-      "genre": "Documentaire",
-      "directors": [
-        "Alain Cavalier"
-      ],
-      "cast": [
-        "Alain Cavalier",
-        "Françoise Widhoff",
-        "Vincent Lindon"
-      ],
-      "synopsis": "Alain vieillit. Cela fait des années qu'il filme son quotidien : Françoise sa compagne, ses rencontres, la nature et les animaux, la vie dans tout ce qu'elle recèle de magnifique ou de cruel. Ayant vécu toute sa vie pour filmer, la caméra comme extension de son bras il a observé le monde avec une poésie de l'authenticité et de la simplicité. L'altérité, l'approche de la mort, la puissance de la vie, l'importance de l'autre s'entremêlent alors qu'il revient sur les 15 dernières années de sa vie de cinéaste comme d'Homme.",
-      "poster_url": "posters/1492998.webp",
-      "detail_url": "https://www.cinefil.com/film/merci-detre-venu",
-      "trailer_youtube_id": null,
-      "seances": [
-        {
-          "date": "2026-12-02",
-          "time": "18:35",
+          "date": "2026-12-14",
+          "time": "16:05",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
-          "time": "16:20",
+          "date": "2026-12-14",
+          "time": "18:15",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "14:10",
+          "date": "2026-12-14",
+          "time": "20:30",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "14:10",
+          "date": "2026-12-15",
+          "time": "13:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
-          "time": "16:00",
+          "date": "2026-12-15",
+          "time": "16:10",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "20:30",
           "version": "VF"
         }
       ]
@@ -821,133 +728,209 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "14:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "16:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:30",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "13:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "15:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "20:30",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "14:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "16:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "20:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "13:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "16:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "20:35",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
+          "date": "2026-12-09",
           "time": "13:45",
           "version": "VO"
         },
         {
-          "date": "2026-12-06",
-          "time": "16:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "20:35",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "13:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "15:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "20:30",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "14:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "time": "16:05",
           "version": "VO"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
+          "time": "20:35",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "13:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "16:05",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "20:35",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "13:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "16:05",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "19:55",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "13:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "16:05",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "20:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "14:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:55",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "20:35",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "13:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "16:05",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "20:45",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "16:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:00",
+          "version": "VO"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "20:35",
+          "version": "VO"
+        }
+      ]
+    },
+    {
+      "title": "Plus fort que moi",
+      "year": 2026,
+      "duration_min": 121,
+      "genre": "Drame",
+      "directors": [
+        "Kirk Jones"
+      ],
+      "cast": [
+        "Robert Aramayo",
+        "Maxine Peake",
+        "Peter Mullan"
+      ],
+      "synopsis": "Je cligne des yeux. Je tressaute. Je saute. Je clique. Je siffle. Je crie. Diagnostiqué atteint du syndrome de Gilles de la Tourette à 15 ans, John Davidson traverse des années d'adolescence chaotiques et parvient à l'âge adulte en dépit des obstacles. À travers la bienveillance de ceux qui l'entourent, il trouve l'inspiration nécessaire pour découvrir le vrai sens de sa vie.",
+      "poster_url": "posters/1326539.webp",
+      "detail_url": "https://www.cinefil.com/film/plus-fort-que-moi",
+      "trailer_youtube_id": null,
+      "seances": [
+        {
+          "date": "2026-12-13",
+          "time": "10:55",
+          "version": "VO"
+        }
+      ]
+    },
+    {
+      "title": "Raison et sentiments",
+      "year": 2026,
+      "duration_min": 132,
+      "genre": "Romance",
+      "directors": [
+        "Georgia Oakley"
+      ],
+      "cast": [
+        "Daisy Edgar-Jones",
+        "Esme Creed-Miles",
+        "Caitriona Balfe"
+      ],
+      "synopsis": "Les sœurs Elinor et Marianne Dashwood doivent quitter leur domaine du Sussex et s'installer chez un parent éloigné, affrontant l'amour et les difficultés financières.",
+      "poster_url": "posters/1443745.webp",
+      "detail_url": "https://www.cinefil.com/film/raison-et-sentiments-2026",
+      "trailer_youtube_id": null,
+      "seances": [
+        {
+          "date": "2026-12-09",
+          "time": "14:00",
+          "version": "VO"
+        }
+      ]
+    },
+    {
+      "title": "The Education of Jane Cumming",
+      "year": 2026,
+      "duration_min": 114,
+      "genre": "Drame",
+      "directors": [
+        "Sophie Heldman"
+      ],
+      "cast": [
+        "Flora Nicholson",
+        "Clare Dunne",
+        "Mia Tharia"
+      ],
+      "synopsis": "Édimbourg, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.",
+      "poster_url": "posters/1563480.webp",
+      "detail_url": "https://www.cinefil.com/film/the-education-of-jane-cumming",
+      "trailer_youtube_id": null,
+      "seances": [
+        {
+          "date": "2026-12-12",
           "time": "20:30",
           "version": "VO"
         }
       ]
     },
     {
-      "title": "Premières neiges",
-      "year": 2025,
-      "duration_min": 37,
-      "genre": null,
-      "directors": [],
-      "cast": [],
-      "synopsis": "La neige n’a pas son pareil pour faire des merveilles. Elle invite au jeu, bien sûr, mais aussi à la rêverie, au fantastique, à l’observation et à la découverte. Plaisir du toucher, sensation de froid, le blanc envahit l’écran.",
-      "poster_url": "posters/1264447.webp",
-      "detail_url": "https://www.cinefil.com/film/premieres-neiges-2025",
+      "title": "The Good Boy",
+      "year": 2026,
+      "duration_min": 110,
+      "genre": "Thriller",
+      "directors": [
+        "Jan Komasa"
+      ],
+      "cast": [
+        "Anson Boon",
+        "Stephen Graham",
+        "Andrea Riseborough"
+      ],
+      "synopsis": "Tommy, un jeune voyou de 19 ans, mène une vie faite de drogue, de fêtes et de violence. Une nuit, lors d'une beuverie avec ses amis imprudents, il se retrouve séparé du groupe et est enlevé par un inconnu. Habitué à la violence, il est fou de rage et horrifié lorsqu'il se réveille enchaîné dans la cave de la maison isolée de Chris, sa femme Kathryn et leur jeune fils Jonathan, en banlieue. La famille entreprend alors de remettre Tommy dans le droit chemin, le forçant à se soumettre à leurs manipulations impitoyables ou chercher à s'échapper à tout prix.",
+      "poster_url": "posters/1513410.webp",
+      "detail_url": "https://www.cinefil.com/film/the-good-boy",
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-06",
-          "time": "10:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "11:35",
-          "version": "VF"
+          "date": "2026-12-11",
+          "time": "22:10",
+          "version": "VO"
         }
       ]
     },
@@ -970,108 +953,88 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "14:00",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "18:30",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "20:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "16:15",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "18:20",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-03",
-          "time": "20:30",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "14:00",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "18:25",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "20:00",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "16:00",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "18:25",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "20:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
+          "date": "2026-12-09",
           "time": "13:55",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
-          "time": "18:05",
+          "date": "2026-12-09",
+          "time": "18:30",
           "version": "VF"
         },
         {
-          "date": "2026-12-06",
-          "time": "20:45",
+          "date": "2026-12-10",
+          "time": "16:05",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "16:15",
+          "date": "2026-12-10",
+          "time": "20:25",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "18:20",
+          "date": "2026-12-11",
+          "time": "13:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-07",
-          "time": "20:15",
+          "date": "2026-12-11",
+          "time": "17:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
-          "time": "14:00",
+          "date": "2026-12-12",
+          "time": "16:10",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
-          "time": "18:00",
+          "date": "2026-12-12",
+          "time": "20:25",
           "version": "VF"
         },
         {
-          "date": "2026-12-08",
-          "time": "20:15",
+          "date": "2026-12-13",
+          "time": "11:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "13:55",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "18:25",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "13:55",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "16:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "20:30",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "14:05",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "15:55",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:30",
           "version": "VF"
         }
       ]
@@ -1095,73 +1058,73 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
+          "time": "16:10",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "20:40",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "13:50",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "18:15",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "15:50",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "20:45",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-12",
           "time": "14:00",
           "version": "VF"
         },
         {
-          "date": "2026-12-02",
-          "time": "20:35",
+          "date": "2026-12-12",
+          "time": "18:25",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
-          "time": "16:00",
+          "date": "2026-12-13",
+          "time": "16:20",
           "version": "VF"
         },
         {
-          "date": "2026-12-03",
-          "time": "20:35",
+          "date": "2026-12-13",
+          "time": "20:25",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "16:00",
+          "date": "2026-12-14",
+          "time": "13:45",
           "version": "VF"
         },
         {
-          "date": "2026-12-04",
-          "time": "20:35",
+          "date": "2026-12-14",
+          "time": "18:25",
           "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "13:55",
+          "date": "2026-12-15",
+          "time": "16:05",
           "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "20:35",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "15:55",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "18:30",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "16:00",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "20:30",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "14:00",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "20:35",
+          "date": "2026-12-15",
+          "time": "20:45",
           "version": "VF"
         }
       ]
@@ -1185,49 +1148,56 @@
       "trailer_youtube_id": null,
       "seances": [
         {
-          "date": "2026-12-02",
-          "time": "18:00",
+          "date": "2026-12-11",
+          "time": "22:15",
           "version": "VO"
         },
         {
-          "date": "2026-12-03",
-          "time": "18:15",
+          "date": "2026-12-12",
+          "time": "22:15",
           "version": "VO"
         },
         {
-          "date": "2026-12-04",
-          "time": "18:15",
+          "date": "2026-12-14",
+          "time": "20:35",
           "version": "VO"
         },
         {
-          "date": "2026-12-04",
-          "time": "22:10",
+          "date": "2026-12-15",
+          "time": "13:55",
           "version": "VO"
+        }
+      ]
+    },
+    {
+      "title": "À la poursuite de l'Affreunard",
+      "year": 2026,
+      "duration_min": 44,
+      "genre": null,
+      "directors": [
+        "Benjamin Botella",
+        "Zoltan Horvath"
+      ],
+      "cast": [],
+      "synopsis": "Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!",
+      "poster_url": "posters/1518204.webp",
+      "detail_url": "https://www.cinefil.com/film/a-la-poursuite-de-l-affreunard",
+      "trailer_youtube_id": null,
+      "seances": [
+        {
+          "date": "2026-12-09",
+          "time": "16:15",
+          "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "18:15",
-          "version": "VO"
+          "date": "2026-12-12",
+          "time": "16:15",
+          "version": "VF"
         },
         {
-          "date": "2026-12-05",
-          "time": "22:10",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "18:20",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "18:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-08",
-          "time": "18:15",
-          "version": "VO"
+          "date": "2026-12-13",
+          "time": "10:45",
+          "version": "VF"
         }
       ]
     }
