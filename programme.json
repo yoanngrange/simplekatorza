@@ -6,7 +6,7 @@
     "billetterie_url": "https://www.katorza.fr/katorza/alaffiche/katorza"
   },
   "source": "https://www.cinefil.com/cinema/le-katorza-nantes/programmation",
-  "scraped_at": "2026-12-09T09:00:06+01:00",
+  "scraped_at": "2026-12-10T09:43:11+01:00",
   "films": [
     {
       "title": "Club Kid",
@@ -24,13 +24,8 @@
       "synopsis": "La vie d'un ancien organisateur de fêtes clandestines usé par le temps prend une tournure inattendue quand il est forcé de s'occuper d'un fils dont il ignorait l'existence.",
       "poster_url": "posters/1453942.webp",
       "detail_url": "https://www.cinefil.com/film/club-kid",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "hOUxoP2_nJA",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "18:00",
-          "version": "VO"
-        },
         {
           "date": "2026-12-10",
           "time": "13:55",
@@ -79,18 +74,8 @@
       "synopsis": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu'il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d'exister.",
       "poster_url": "posters/1537477.webp",
       "detail_url": "https://www.cinefil.com/film/du-fioul-dans-les-arteres",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "etbykSn91To",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "18:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "20:45",
-          "version": "VF"
-        },
         {
           "date": "2026-12-10",
           "time": "14:00",
@@ -169,7 +154,7 @@
       "synopsis": "La conclusion épique. Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?",
       "poster_url": "posters/1581925.webp",
       "detail_url": "https://www.cinefil.com/film/dune-troisieme-partie",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "-Gbb_JIht8k",
       "seances": [
         {
           "date": "2026-12-15",
@@ -194,18 +179,8 @@
       "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et constitué le trio parfait, avec le bassiste Scott LaFaro, considéré comme son âme sœur musicale. Une résidence au Village Vanguard de New York aboutit à l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Anéanti par le chagrin, Evans cesse de jouer.",
       "poster_url": "posters/1547252.webp",
       "detail_url": "https://www.cinefil.com/film/everybody-digs-bill-evans",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "MyE44F7YjGE",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "14:00",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "18:25",
-          "version": "VO"
-        },
         {
           "date": "2026-12-10",
           "time": "16:15",
@@ -284,18 +259,8 @@
       "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
       "poster_url": "posters/1553308.webp",
       "detail_url": "https://www.cinefil.com/film/fatherland-2026",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "kcIwaNOVj-Y",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "15:55",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "20:20",
-          "version": "VO"
-        },
         {
           "date": "2026-12-10",
           "time": "14:05",
@@ -374,7 +339,7 @@
       "synopsis": "L’histoire d’un jeune garçon qui grandit dans le milieu rural du Nord de la France. Sa vie est prédestinée : comme ses frères, Gabin devra se former aux métiers de la viande, puis reprendre la boucherie de son père. Mais Gabin imagine son avenir différemment. Tiraillé entre loyauté familiale et envies d’échappées, il tente de trouver sa propre voie. Gabin est une saga familiale, un récit d’émancipation et le portrait d’une région déshéritée. Le tournage de ce documentaire au long cours traverse une décennie.",
       "poster_url": "posters/1538551.webp",
       "detail_url": "https://www.cinefil.com/film/gabin",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "AlPgHfPLv0c",
       "seances": [
         {
           "date": "2026-12-10",
@@ -419,7 +384,7 @@
       "synopsis": "Le long d'une route oubliée, la famille O'Reilly vit dans une vieille caravane échouée au milieu des champs. Pa, Lisa et leurs dix enfants traversent les saisons dans ce fragile château de tôle, héritiers d'un mode de vie en sursis. Menacés d'expulsion, leur équilibre de fortune vacille mais ils résistent, fidèles à leurs traditions. Les enfants rient, les chiens aboient, la caravane tient encore, mais pour combien de temps ?",
       "poster_url": "posters/1458284.webp",
       "detail_url": "https://www.cinefil.com/film/irish-travellers",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "rK_E5reoeTM",
       "seances": [
         {
           "date": "2026-12-12",
@@ -444,13 +409,8 @@
       "synopsis": "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement.",
       "poster_url": "posters/1513534.webp",
       "detail_url": "https://www.cinefil.com/film/la-gradiva",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "qC9Keq5biXw",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "17:45",
-          "version": "VF"
-        },
         {
           "date": "2026-12-10",
           "time": "15:55",
@@ -519,7 +479,7 @@
       "synopsis": "Nous suivrons Misael, le protagoniste du roman original, poursuivant son existence dans les bois en tant que bûcheron indépendant, où il goûte à une « liberté tranquille » ; puis cette liberté relative se trouve perturbée lorsqu'il est contraint de s'occuper de sa sœur aînée, et la logique qui structurait son existence commence à se désagréger.",
       "poster_url": "posters/1550700.webp",
       "detail_url": "https://www.cinefil.com/film/la-libertad-doble-2026",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "FqWI_zsZNwM",
       "seances": [
         {
           "date": "2026-12-12",
@@ -550,13 +510,8 @@
       "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !",
       "poster_url": "posters/1538548.webp",
       "detail_url": "https://www.cinefil.com/film/le-noel-d-ernest-et-celestine",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "HuHGcT1eE_o",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "14:15",
-          "version": "VF"
-        },
         {
           "date": "2026-12-12",
           "time": "14:15",
@@ -595,23 +550,8 @@
       "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
       "poster_url": "posters/1547258.webp",
       "detail_url": "https://www.cinefil.com/film/mariage-au-gout-d-orange",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "Y_WKexZoL2U",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "13:45",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:05",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "20:30",
-          "version": "VF"
-        },
         {
           "date": "2026-12-10",
           "time": "15:55",
@@ -725,23 +665,8 @@
       "synopsis": "Deux frères qui poursuivent le rêve américain se retrouvent impliqués dans un plan qui s'avère finalement trop beau pour être vrai.",
       "poster_url": "posters/1538552.webp",
       "detail_url": "https://www.cinefil.com/film/paper-tiger",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "03dENcooFTM",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "13:45",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "16:05",
-          "version": "VO"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "20:35",
-          "version": "VO"
-        },
         {
           "date": "2026-12-10",
           "time": "13:45",
@@ -850,36 +775,11 @@
       "synopsis": "Je cligne des yeux. Je tressaute. Je saute. Je clique. Je siffle. Je crie. Diagnostiqué atteint du syndrome de Gilles de la Tourette à 15 ans, John Davidson traverse des années d'adolescence chaotiques et parvient à l'âge adulte en dépit des obstacles. À travers la bienveillance de ceux qui l'entourent, il trouve l'inspiration nécessaire pour découvrir le vrai sens de sa vie.",
       "poster_url": "posters/1326539.webp",
       "detail_url": "https://www.cinefil.com/film/plus-fort-que-moi",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "clRWDpoPo9w",
       "seances": [
         {
           "date": "2026-12-13",
           "time": "10:55",
-          "version": "VO"
-        }
-      ]
-    },
-    {
-      "title": "Raison et sentiments",
-      "year": 2026,
-      "duration_min": 132,
-      "genre": "Romance",
-      "directors": [
-        "Georgia Oakley"
-      ],
-      "cast": [
-        "Daisy Edgar-Jones",
-        "Esme Creed-Miles",
-        "Caitriona Balfe"
-      ],
-      "synopsis": "Les sœurs Elinor et Marianne Dashwood doivent quitter leur domaine du Sussex et s'installer chez un parent éloigné, affrontant l'amour et les difficultés financières.",
-      "poster_url": "posters/1443745.webp",
-      "detail_url": "https://www.cinefil.com/film/raison-et-sentiments-2026",
-      "trailer_youtube_id": null,
-      "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "14:00",
           "version": "VO"
         }
       ]
@@ -900,7 +800,7 @@
       "synopsis": "Édimbourg, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.",
       "poster_url": "posters/1563480.webp",
       "detail_url": "https://www.cinefil.com/film/the-education-of-jane-cumming",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "hO-a4vyT4ig",
       "seances": [
         {
           "date": "2026-12-12",
@@ -925,7 +825,7 @@
       "synopsis": "Tommy, un jeune voyou de 19 ans, mène une vie faite de drogue, de fêtes et de violence. Une nuit, lors d'une beuverie avec ses amis imprudents, il se retrouve séparé du groupe et est enlevé par un inconnu. Habitué à la violence, il est fou de rage et horrifié lorsqu'il se réveille enchaîné dans la cave de la maison isolée de Chris, sa femme Kathryn et leur jeune fils Jonathan, en banlieue. La famille entreprend alors de remettre Tommy dans le droit chemin, le forçant à se soumettre à leurs manipulations impitoyables ou chercher à s'échapper à tout prix.",
       "poster_url": "posters/1513410.webp",
       "detail_url": "https://www.cinefil.com/film/the-good-boy",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "fDqF7feQCgA",
       "seances": [
         {
           "date": "2026-12-11",
@@ -950,18 +850,8 @@
       "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
       "poster_url": "posters/1463466.webp",
       "detail_url": "https://www.cinefil.com/film/un-bon-petit-soldat",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "WiP0U5pXyQo",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "13:55",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "18:30",
-          "version": "VF"
-        },
         {
           "date": "2026-12-10",
           "time": "16:05",
@@ -1055,18 +945,8 @@
       "synopsis": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
       "poster_url": "posters/1563470.webp",
       "detail_url": "https://www.cinefil.com/film/un-peu-avant-minuit",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "ay2xaul4Z7U",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "16:10",
-          "version": "VF"
-        },
-        {
-          "date": "2026-12-09",
-          "time": "20:40",
-          "version": "VF"
-        },
         {
           "date": "2026-12-10",
           "time": "13:50",
@@ -1145,7 +1025,7 @@
       "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
       "poster_url": "posters/1547927.webp",
       "detail_url": "https://www.cinefil.com/film/wild-horse-nine",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "WhEs8kLj5G8",
       "seances": [
         {
           "date": "2026-12-11",
@@ -1182,13 +1062,8 @@
       "synopsis": "Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!",
       "poster_url": "posters/1518204.webp",
       "detail_url": "https://www.cinefil.com/film/a-la-poursuite-de-l-affreunard",
-      "trailer_youtube_id": null,
+      "trailer_youtube_id": "1eRSBb9njcM",
       "seances": [
-        {
-          "date": "2026-12-09",
-          "time": "16:15",
-          "version": "VF"
-        },
         {
           "date": "2026-12-12",
           "time": "16:15",
