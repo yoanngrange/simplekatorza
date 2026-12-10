@@ -45,6 +45,13 @@ if [ ! -d ".venv" ]; then
 fi
 source .venv/bin/activate
 
+# Clé YouTube (bandes-annonces) : fichier .env local, non versionné, ex.
+#   YOUTUBE_API_KEY=xxxx
+# Sans elle, le scraper ne cherche aucune bande-annonce et le bouton disparaît.
+if [ -f .env ]; then
+    set -a; source .env; set +a
+fi
+
 echo "→ Scraping…"
 python3 scraper.py
 
