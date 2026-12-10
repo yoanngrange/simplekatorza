@@ -46,6 +46,7 @@
     gap: 16px;
     flex-wrap: wrap;
   }
+  h1.brand a { display: block; }
   h1.brand { font-family: var(--font-display); font-weight: 400; line-height: 0.95; letter-spacing: 0.005em; margin: 0; }
   .brand-simple { display: block; color: var(--accent); font-size: clamp(14px, 2.4vw, 22px); letter-spacing: 0.18em; margin-bottom: 0.08em; padding-left: 0.15em; }
   .brand-katorza { display: block; font-size: clamp(36px, 7vw, 64px); letter-spacing: 0.005em; white-space: nowrap; }
@@ -127,7 +128,7 @@
 <body>
 
 <header class="masthead">
-  <h1 class="brand">
+  <h1 class="brand"><a href="../" aria-label="simpleKatorza — retour au programme">
     <span class="brand-simple">SIMPLE</span>
     <span class="brand-katorza"><span class="brand-kat">KAT</span><span class="brand-o"><span class="brand-o-letter">O</span><svg class="brand-cat" viewBox="0 0 169 171" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <path d="M168.639 84.3195C168.639 130.888 130.888 168.639 84.3195 168.639C37.7511 168.639 0 130.888 0 84.3195C0 37.7511 37.7511 0 84.3195 0C130.888 0 168.639 37.7511 168.639 84.3195Z" fill="#FEE304"/>
@@ -137,7 +138,7 @@
       <path d="M91.3584 80.0102C91.3584 76.4366 97.7202 76.4257 101.746 77.5854C102.98 77.9408 104.177 78.8981 103.694 80.0877C102.798 82.2935 99.2012 85.2376 96.5859 85.2376C93.101 85.2376 91.3584 85.2376 91.3584 80.0102Z" fill="#FEE304"/>
       <path d="M95.7586 80.897C95.7586 82.5354 96.4228 83.8636 97.242 83.8636C98.0612 83.8636 98.7253 82.5354 98.7253 80.897C98.7253 79.2586 97.1297 76.3671 97.242 78.5759C97.1297 76.3671 95.7586 79.2586 95.7586 80.897Z" fill="black"/>
     </svg></span><span class="brand-rza">RZA</span></span>
-  </h1>
+  </a></h1>
   <a class="back" href="../">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
     Retour au programme
@@ -173,6 +174,10 @@
       ></iframe>
     </div>
     <h2 class="title" id="video-title"></h2>
+    <a class="back" href="../">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      Retour au programme
+    </a>
   `;
 
   // Titre réel de la vidéo via l'oEmbed public YouTube (pas de clé requise) —

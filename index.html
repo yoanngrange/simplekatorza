@@ -201,18 +201,24 @@
   }
 
   .trailer-btn {
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 100%;
+    padding: 5px 11px 5px 9px;
+    border-radius: 100px;
     background: var(--accent);
     color: var(--bg);
-    display: grid;
-    place-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
     flex-shrink: 0;
     transition: transform 0.15s ease;
   }
-  .trailer-btn:hover, .trailer-btn:active { transform: scale(1.1); }
-  .trailer-btn svg { width: 12px; height: 12px; margin-left: 2px; }
+  .trailer-btn:hover, .trailer-btn:active { transform: scale(1.05); }
+  .trailer-btn svg { width: 11px; height: 11px; flex-shrink: 0; }
+  .trailer-btn.in-body { display: none; align-self: flex-start; }
 
   .film-body { display: flex; flex-direction: column; gap: 14px; }
 
@@ -541,6 +547,8 @@
   /* --- Responsive --- */
   @media (max-width: 780px) {
     .film { grid-template-columns: 90px 1fr; gap: 16px; padding: 20px 0; }
+    .trailer-btn.in-poster { display: none; }
+    .trailer-btn.in-body { display: inline-flex; }
     .film-synopsis { font-size: 13px; }
     .seances { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
     .day-header {
@@ -726,15 +734,17 @@
   }
 
   function renderFilmCard(film) {
-    const trailerBtn = film.trailer_youtube_id
-      ? `<a class="trailer-btn" href="trailer/?v=${encodeURIComponent(film.trailer_youtube_id)}" title="Voir la bande-annonce" aria-label="Voir la bande-annonce de ${escapeHtml(film.title)}">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    // Bouton affiché sous l'affiche sur grand écran, sous les infos du film sur mobile
+    // (la colonne de l'affiche y est trop étroite pour le libellé)
+    const trailerBtn = (where) => film.trailer_youtube_id
+      ? `<a class="trailer-btn ${where}" href="trailer/?v=${encodeURIComponent(film.trailer_youtube_id)}" title="Voir la bande-annonce" aria-label="Voir la bande-annonce de ${escapeHtml(film.title)}">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Bande-annonce
         </a>`
       : '';
     const poster = film.poster_url
       ? `<div class="poster"><img src="${film.poster_url}" alt="Affiche ${escapeHtml(film.title)}" loading="lazy" onerror="this.parentElement.classList.add('no-img'); this.remove();"></div>`
       : `<div class="poster no-img"></div>`;
-    const posterEl = `<div class="poster-col">${poster}${trailerBtn}</div>`;
+    const posterEl = `<div class="poster-col">${poster}${trailerBtn('in-poster')}</div>`;
 
     const meta = [];
     if (film.year) meta.push(`<span>${film.year}</span>`);
@@ -774,6 +784,7 @@
         <div class="film-body">
           <h2 class="film-title"><a href="${film.detail_url || '#'}" target="_blank" rel="noopener">${escapeHtml(film.title)}</a></h2>
           <div class="film-meta">${meta.join('')}</div>
+          ${trailerBtn('in-body')}
           ${state.showSynopsis && film.synopsis ? `<p class="film-synopsis">${escapeHtml(film.synopsis)}</p>` : ''}
           <div class="seances">${daysHtml}</div>
         </div>
